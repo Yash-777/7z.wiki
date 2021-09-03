@@ -70,3 +70,46 @@ Everything is Ok
 Size:       82
 Compressed: 104
 ```
+
+> Examples: https://thedeveloperblog.com/7-zip-examples
+
+**Command a**. You can use the "a" command with the single letter a. This command stands for "archive" or "add." Use it to put files in an archive. You have to specify the destination archive, and the source files (in that order).
+
+```cmd
+C:\Yash\GZIP\7za920>7za a -t7z CompressedFiles_Yash.7z C:\Yash\GZIP\Files\*.txt
+
+Scanning
+
+Updating archive CompressedFiles_Yash.7z
+
+Compressing  archive.txt
+Compressing  SampleText.txt
+
+Everything is Ok
+```
+
+**Command l**. We next use the single-letter "l" (lowercase letter ell) command. The lowercase L is used to list the contents of archives and you probably will not need to use it often.
+
+```cmd
+C:\Yash\GZIP\7za920>7za l CompressedFiles_Yash.7z
+
+Listing archive: CompressedFiles_Yash.7z
+
+--
+Path = CompressedFiles_Yash.7z
+Type = 7z
+Method = LZMA
+Solid = +
+Blocks = 1
+Physical Size = 258
+Headers Size = 181
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2021-06-11 13:39:43 ....A           82           77  archive.txt
+2021-06-14 06:59:51 ....A           82               SampleText.txt
+------------------- ----- ------------ ------------  ------------------------
+                                   164           77  2 files, 0 folders
+```
+
+**Command e**. Here we use the "e" command in your console window. The "e" stands for extract, and it means to unzip or expand an archive. You must specify the source archive always, and may also specify a destination.
